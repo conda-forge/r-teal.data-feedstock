@@ -3,7 +3,7 @@
 
 package:
   name: r-teal.data
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 31329e85e8a09a7b6eb17e999e305499cd0c004dc021bb8738782c2732fc13f1
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
